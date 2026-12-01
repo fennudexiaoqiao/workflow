@@ -22,8 +22,7 @@
 #include <utility>
 #include <functional>
 // Forward declaration to avoid OpenSSL dependency
-typedef void SSL;
-typedef void SSL_CTX;
+#include <openssl/ssl.h>
 #include "HttpMessage.h"
 #include "WFTask.h"
 #include "WFTaskFactory.h"

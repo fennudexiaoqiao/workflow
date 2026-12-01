@@ -24,9 +24,7 @@
 #include <string>
 #include <unordered_map>
 // Forward declaration to avoid OpenSSL dependency
-typedef void SSL;
-typedef void SSL_CTX;
-typedef void BIO;
+#include <openssl/ssl.h>
 #include "WFTaskError.h"
 #include "WFTaskFactory.h"
 #include "StringUtil.h"

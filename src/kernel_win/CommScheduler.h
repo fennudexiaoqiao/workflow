@@ -21,8 +21,7 @@
 #define _COMMSCHEDULER_H_
 
 // Forward declaration to avoid OpenSSL dependency
-typedef void SSL;
-typedef void SSL_CTX;
+#include <openssl/ssl.h>
 #include <mutex>
 #include <condition_variable>
 #include "PlatformSocket.h"

@@ -21,9 +21,7 @@
 #define _COMMUNICATOR_H_
 
 // Forward declaration to avoid OpenSSL dependency
-typedef void SSL;
-typedef void BIO;
-typedef void SSL_CTX;
+#include <openssl/ssl.h>
 #include <stddef.h>
 #include <stdint.h>
 #include <mutex>

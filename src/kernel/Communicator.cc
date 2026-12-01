@@ -29,9 +29,7 @@
 #include <string.h>
 #include <pthread.h>
 // Forward declaration to avoid OpenSSL dependency
-typedef void SSL;
-typedef void SSL_CTX;
-typedef void BIO;
+#include <openssl/ssl.h>
 #include "list.h"
 #include "msgqueue.h"
 #include "thrdpool.h"

@@ -26,8 +26,7 @@
 #include <stddef.h>
 #include <pthread.h>
 // Forward declaration to avoid OpenSSL dependency
-typedef void SSL;
-typedef void SSL_CTX;
+#include <openssl/ssl.h>
 #include "list.h"
 #include "poller.h"
 

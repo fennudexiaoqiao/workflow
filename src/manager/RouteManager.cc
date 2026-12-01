@@ -26,8 +26,7 @@
 #include <string>
 #include <algorithm>
 // Forward declaration to avoid OpenSSL dependency
-typedef void SSL;
-typedef void SSL_CTX;
+#include <openssl/ssl.h>
 #include "PlatformSocket.h"
 #include "list.h"
 #include "rbtree.h"

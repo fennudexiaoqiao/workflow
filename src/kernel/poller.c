@@ -35,7 +35,7 @@
 #include <string.h>
 #include <pthread.h>
 // Forward declaration to avoid OpenSSL dependency
-typedef void SSL;
+#include <openssl/ssl.h>
 #include "list.h"
 #include "rbtree.h"
 #include "poller.h"

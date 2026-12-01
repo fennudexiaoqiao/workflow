@@ -26,8 +26,7 @@
 #include <mutex>
 #include <condition_variable>
 // Forward declaration to avoid OpenSSL dependency
-typedef void SSL;
-typedef void SSL_CTX;
+#include <openssl/ssl.h>
 #include "PlatformSocket.h"
 #include "CommScheduler.h"
 #include "EndpointParams.h"

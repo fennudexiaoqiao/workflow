@@ -27,8 +27,7 @@
 #include <utility>
 #include <atomic>
 // Forward declaration to avoid OpenSSL dependency
-typedef void SSL;
-typedef void SSL_CTX;
+#include <openssl/ssl.h>
 #include "PlatformSocket.h"
 #include "WFGlobal.h"
 #include "Workflow.h"

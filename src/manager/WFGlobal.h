@@ -27,8 +27,7 @@
 #endif
 
 // Forward declaration to avoid OpenSSL dependency
-typedef void SSL;
-typedef void SSL_CTX;
+#include <openssl/ssl.h>
 #include <string>
 #include "CommScheduler.h"
 #include "DnsCache.h"

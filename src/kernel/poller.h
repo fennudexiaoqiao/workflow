@@ -22,8 +22,12 @@
 #include <sys/types.h>
 #include <sys/socket.h>
 #include <time.h>
-// Forward declaration to avoid OpenSSL dependency
-typedef void SSL;
+// 原分支用 `typedef void SSL;` 前向声明来避免 OpenSSL 依赖，
+// 但 kernel/poller.c 实际调用了 SSL_get_error / SSL_read / SSL_write
+// 以及 SSL_ERROR_WANT_READ 等宏，仅凭前向声明无法编译
+// （Linux/GCC 下直接报 "undeclared"，MSVC 对未声明函数也只是告警后链接失败）。
+// 这里改为引入真实头文件；调用方与 CI 镜像需提供 libssl-dev。
+#include <openssl/ssl.h>
 
 typedef struct __poller poller_t;
 typedef struct __poller_message poller_message_t;

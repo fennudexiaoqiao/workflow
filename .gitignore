@@ -36,3 +36,5 @@ _include
 _lib
 .vscode
 build.cmake
+# configure 生成到源码目录的产物
+workflow-config.cmake

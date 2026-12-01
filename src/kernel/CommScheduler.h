@@ -23,8 +23,7 @@
 #include <sys/socket.h>
 #include <pthread.h>
 // Forward declaration to avoid OpenSSL dependency
-typedef void SSL;
-typedef void SSL_CTX;
+#include <openssl/ssl.h>
 #include "Communicator.h"
 
 class CommSchedObject

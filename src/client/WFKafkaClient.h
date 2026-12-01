@@ -23,8 +23,7 @@
 #include <vector>
 #include <functional>
 // Forward declaration to avoid OpenSSL dependency
-typedef void SSL;
-typedef void SSL_CTX;
+#include <openssl/ssl.h>
 #include "WFTask.h"
 #include "KafkaMessage.h"
 #include "KafkaResult.h"
